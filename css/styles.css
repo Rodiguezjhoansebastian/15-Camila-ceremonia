@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap');
+
+.portada-picture {
+    background-image: url('../img/1\ \(9\).jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.heart {
+    --size: 20px;
+    --color: #8e7151;
+    transform: rotate(45deg);
+    animation: beat 1s infinite alternate ease-in-out;
+    margin-top: 10px;
+}
+
+@keyframes beat {
+    to {
+        transform: rotate(45deg) scale(1.05);
+    }
+}
+
+.heart,
+.heart::before,
+.heart::after {
+    width: var(--size);
+    height: var(--size);
+    background: var(--color);
+}
+
+.heart::before,
+.heart::after {
+    content: '';
+    display: block;
+    border-radius: 50%;
+}
+
+.heart::before {
+    margin-top: calc(var(--size)*-.5);
+
+}
+
+.heart::after {
+    margin-top: calc(var(--size)* -0.5);
+    margin-left: calc(var(--size)* -0.5);
+}
+
+.frase-personalizada {
+    text-align: center;
+    font-family: "Petit Formal Script", cursive;
+    font-weight: 400;
+    font-size: 20px;
+    color: #606060;
+    padding: 40px;
+    margin-top: -30px;
+    background-color: #fffffa;
+}
+
+.align-items-center {
+    justify-content: center;
+}
